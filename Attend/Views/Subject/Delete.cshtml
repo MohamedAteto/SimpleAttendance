@@ -1,0 +1,32 @@
+﻿@model Attend.Models.Subject
+
+<h1>Delete Page</h1>
+
+<div class="alert alert-danger">
+	 <strong>Are you sure that you wanna to delete this Subject ??</strong>
+</div>
+
+<div class="card">
+	<div class="card-body">
+		<h4 class="card-title">Subject Information</h4>
+
+		<dl class="card-group">
+			<dt class="col-sm-1">Id</dt>
+			<dd class="col-sm-1">@Model.SubjectId</dd>
+
+
+			<dt class="col-sm-1">Name</dt>
+			<dd class="col-sm-1">@Model.SubjectName</dd>
+		</dl>
+	</div>
+</div>
+
+<form class="form-control" asp-action="Delete">
+
+	<div>
+		<input type="hidden" asp-for="SubjectId" />
+		<button type="submit">Delete</button>
+		<a asp-action="Index" class="btn btn-outline-secondary"> Back</a>
+	</div>
+
+</form>

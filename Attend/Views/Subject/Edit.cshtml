@@ -1,0 +1,16 @@
+﻿@model Attend.Models.Subject
+
+<h1>Edit Page</h1>
+
+
+<form class="form-control" asp-action="Edit" method="post">
+	<input type="hidden" asp-for="SubjectId" />
+
+	<div>
+		<label>Name</label>
+		<input asp-for="SubjectName" />
+	</div>
+
+	<button class="btn btn-primary" type="submit">Edit</button>
+	<a asp-action = "Index" class="btn btn-outline-light">Back</a>
+</form>

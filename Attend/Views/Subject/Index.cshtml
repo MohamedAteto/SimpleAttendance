@@ -1,0 +1,27 @@
+﻿@model List<Attend.Models.Subject>
+
+<h1>Subjects List</h1>
+<a class="btn btn-primary" asp-action="Create">Create Subject</a>
+<table class="table">
+	<thead>
+		<tr>
+			<th>Id</th>
+			<th>Name</th>
+			<th>Action</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var student in Model)
+		{
+			<tr>
+				<td>@student.SubjectId</td>
+				<td>@student.SubjectName</td>
+				<td>
+					<a asp-action="Edit" class="btn btn-outline-secondary" asp-route-id="@student.SubjectId">Edite</a>
+					<a asp-action="Delete" class="btn btn-outline-danger" asp-route-id="@student.SubjectId">Delete</a>
+					<a asp-action="Details" class="btn btn-outline-primary" asp-route-id="@student.SubjectId">Detials</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

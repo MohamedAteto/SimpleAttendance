@@ -1,0 +1,19 @@
+﻿@model Attend.Models.Student
+
+<h1>Edit Student</h1>
+
+<form class="form-control" asp-action="Edit" method="post">
+	<input type="hidden"  asp-for="StudentId"/>
+
+	<div>
+		<label>Name</label>
+		<input asp-for="Name" />
+	</div>
+
+	<div>
+		<label>Email</label>
+		<input asp-for="Email" />
+	</div>
+
+	<button class="btn btn-primary" type="submit">Edit</button>
+</form>
